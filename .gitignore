@@ -1,0 +1,26 @@
+# Environments & secrets
+.env
+.env.*
+
+# Large files (>5 MB)
+Relatório_Estetoscópio_Digital.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# LabVIEW temporary / build artifacts
+*.lvlps
+*.aliases
+builds/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
